@@ -4209,7 +4209,7 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
         <div class="dc-q-slot"><span class="dc-q-x">✕</span></div>
         <div class="dc-q-slot"><span class="dc-q-x">✕</span></div>
         <div class="dc-q-slot"><span class="dc-q-x">✕</span></div>
-        <div class="dc-q-arrows">‹‹‹</div>
+        <div class="dc-q-arrows">›››</div>
         <div class="dc-q-thumb">
           <img src="${um(nm[e].img)??nm[e].img}" alt="">
           <span class="dc-q-x">✕</span>
