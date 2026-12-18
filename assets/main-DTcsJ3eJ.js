@@ -4172,6 +4172,7 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
     <img class="dc-card-art" src="${$}assets/units/frames/${(e.img.split(`/`).pop()??``).replace(/^sheet_/,``).replace(/\.png$/,``)}.png" alt="">
     <div class="dc-card-name">${e.name}</div>
     ${gp(e.stars)}
+    <span class="dc-num">0</span>
   </div>`}function hm(e=0){let t=document.documentElement.classList.contains(`layout-original`),n=em(nm[e]?.img),r=e=>e==null?up:typeof e==`number`?e.toLocaleString(`en-US`):e,i=n?.speed??void 0,a=rm(n?.hp)??void 0,o=rm(n?.range)??void 0,s=(n?im(n):null)??void 0,c=rm(n?.costMetal)??void 0,l=rm(n?.costOil)??void 0,u=n?.productionSeconds??void 0,d=u==null?up:`${String(Math.floor(u/3600)).padStart(2,`0`)}:${String(Math.floor(u%3600/60)).padStart(2,`0`)}:${String(u%60).padStart(2,`0`)}`,f=om.map((e,t)=>`<i class="dc-chip r-${t} none" title="${e}: ${up}">${sm[e]}</i>`).join(``),p=[[`gold`,r(c)],[`box`,r(l)],[`clock`,d]].map(([e,t])=>`<div class="dc-cost"><i class="dc-ic ${e}"></i><span>${t}</span></div>`).join(``);return`<div class="screen" id="vehicles" hidden>
     <div class="screen-fit"><div class="screen-panel dc"><div class="panel-inner">
       <div class="screen-head">
