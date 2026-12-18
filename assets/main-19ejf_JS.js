@@ -4003,7 +4003,7 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
           <div class="tb-avatar"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="pbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43525b"/><stop offset="1" stop-color="#1a2227"/></linearGradient></defs><rect width="64" height="64" fill="url(#pbg)"/><path d="M12 64 q20 -26 40 0 z" fill="#4c5a4a"/><circle cx="32" cy="27" r="11" fill="#c9a780"/><path d="M20 24 q12 -13 24 0 q-1 -12 -12 -12 q-11 0 -12 12z" fill="#39432f"/><rect x="24" y="44" width="16" height="4" rx="1" fill="#2a3138"/></svg></div>
           <div class="tb-name">
             <span class="tb-pname">محمد ياسر</span>
-            <span class="tb-level">مستوى <b data-level-num dir="ltr">1</b></span>
+            <span class="tb-level"><span class="tb-lv">LV</span> <b data-level-num dir="ltr">1</b></span>
           </div>
           <div class="tb-cells">
             <div class="tb-cell" data-cell="iron"><b data-val="iron" dir="ltr">0</b></div>
