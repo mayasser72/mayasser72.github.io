@@ -4253,12 +4253,12 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
       </div>
       <div class="tp-note">١٣٥ مهمة من <bdi dir="ltr">ActiveSeaTreasureTask</bdi> (فعالية واحدة، مش كل مهام اللعبة). النوع متحدد لـ٤٨ مهمة بس — الباقي بيظهر برقم نوعه لأنه غير موثّق. العدّادات مش موصولة فمفيش نسبة تقدم مخترعة.</div>
       <div class="tp-list"></div>
-    </div>`,e.appendChild(t);let n=ny[0],r=e=>e.typeAr?e.typeAr:dv.bySource[e.source]?.[e.type]??`نوع ${e.type} (غير موثّق)`,i=()=>{let e=ey.filter(e=>e.source===n),i=t.querySelector(`.tp-list`);i.innerHTML=e.map(e=>`<div class="tp-card">
+    </div>`,e.appendChild(t);let n=ny[0],r=e=>e.typeAr?e.typeAr:dv.bySource[e.source]?.[e.type]??`نوع ${e.type} (غير موثّق)`,i=e=>e.itemsAr?e.itemsAr:e.reward?/^[0-9|]+$/.test(e.reward)?`مكافأة #${e.reward}`:`المكافأة: ${e.reward}`:`بدون مكافأة`,a=()=>{let e=ey.filter(e=>e.source===n),a=t.querySelector(`.tp-list`);a.innerHTML=e.map(e=>`<div class="tp-card">
           <div class="tp-cname" title="${e.nameZh}">${e.name}</div>
           <div class="tp-ctype">${r(e)}</div>
-          <div class="tp-crew">${e.itemsAr||`مكافأة غير موثّقة`}</div>
+          <div class="tp-crew">${i(e)}</div>
           <div class="tp-cmeta">الهدف <bdi dir="ltr">${e.target}</bdi> · سطر <bdi dir="ltr">${e.id}</bdi></div>
-        </div>`).join(``)},a=()=>{t.hidden=!1,i()},o=()=>{t.hidden=!0};t.addEventListener(`click`,e=>{let r=e.target;if(r.closest(`[data-eq]`)){t.hidden=!0,window.dispatchEvent(new CustomEvent(`diefco:open-equipment`));return}if(r.closest(`.tp-tech`)){t.hidden=!0,window.dispatchEvent(new CustomEvent(`diefco:open-tech`));return}if(r.closest(`.tp-close`)||r===t){o();return}let a=r.closest(`[data-src]`);if(a){n=a.dataset.src;for(let e of Array.from(t.querySelectorAll(`.tp-tab`)))e.classList.remove(`active`);a.classList.add(`active`),i()}}),window.addEventListener(`diefco:open-tasks`,a),window.addEventListener(`keydown`,e=>{e.key===`Escape`&&!t.hidden&&o()})}(o2),function(e){let t=iy(),n=document.createElement(`div`);n.className=`tech-panel`,n.hidden=!0,n.innerHTML=`
+        </div>`).join(``)},o=()=>{t.hidden=!1,a()},s=()=>{t.hidden=!0};t.addEventListener(`click`,e=>{let r=e.target;if(r.closest(`[data-eq]`)){t.hidden=!0,window.dispatchEvent(new CustomEvent(`diefco:open-equipment`));return}if(r.closest(`.tp-tech`)){t.hidden=!0,window.dispatchEvent(new CustomEvent(`diefco:open-tech`));return}if(r.closest(`.tp-close`)||r===t){s();return}let i=r.closest(`[data-src]`);if(i){n=i.dataset.src;for(let e of Array.from(t.querySelectorAll(`.tp-tab`)))e.classList.remove(`active`);i.classList.add(`active`),a()}}),window.addEventListener(`diefco:open-tasks`,o),window.addEventListener(`keydown`,e=>{e.key===`Escape`&&!t.hidden&&s()})}(o2),function(e){let t=iy(),n=document.createElement(`div`);n.className=`tech-panel`,n.hidden=!0,n.innerHTML=`
     <div class="tp-window tech-window">
       <div class="tp-head">
         <div class="tp-tabs">
