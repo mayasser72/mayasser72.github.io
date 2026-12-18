@@ -4145,8 +4145,7 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
     <div class="st-row"><span>تكلفة</span><b class="st-cost">${i}</b></div>
     <div class="st-res">${s}</div>
   </div>`}function lm(e,t,n,r=!1){if(e.stars===-2)return`<div class="slot empty"></div>`;let i=e.stars===-1,a=t===`person`?cp[n]:lp[n];return i?`<div class="slot locked">
-      <div class="slot-art placeholder-plate"></div>
-      <span class="slot-lock">🔒</span>
+      ${e.img?`<img class="slot-art-img locked-art" src="${e.img}" alt="">`:``}
     </div>`:`<div class="slot" data-index="${n}">
     <div class="slot-left">
       <div class="slot-portrait">${e.anim?`<img class="slot-art-img slot-anim" src="${e.anim.gif}" alt="">`:e.img?`<img class="slot-art-img" src="${e.img}" alt="">`:`<div class="slot-art placeholder-plate"></div>`}</div>
