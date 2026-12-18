@@ -4165,8 +4165,9 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
     <span class="dc-bar-label">${e}</span>
     <div class="dc-bar"><span class="dc-bar-fill" style="width:${Math.round(Math.max(0,Math.min(1,n))*100)}%"></span><span class="dc-bar-val">${t}</span></div>
   </div>`}var pm=e=>Math.max(1,...lp.map(t=>e(t)||0));function mm(e,t){return e.stars===-1||!e.img?`<div class="dc-card locked"><span class="dc-lock">🔒</span></div>`:`<div class="dc-card" data-index="${t}">
-    <img class="dc-card-art" src="${e.img?`${$}assets/units/frames/${(e.img.split(`/`).pop()??``).replace(/^sheet_/,``).replace(/\.png$/,``)}.png`:``}" alt="">
-    <span class="dc-count">0</span>
+    <img class="dc-card-art" src="${$}assets/units/frames/${(e.img.split(`/`).pop()??``).replace(/^sheet_/,``).replace(/\.png$/,``)}.png" alt="">
+    <div class="dc-card-name">${e.name}</div>
+    ${gp(e.stars)}
   </div>`}function hm(e=0){let t=em(nm[e]?.img),n=e=>e==null?up:typeof e==`number`?e.toLocaleString(`en-US`):e,r=t?.speed??void 0,i=rm(t?.hp)??void 0,a=rm(t?.range)??void 0,o=(t?im(t):null)??void 0,s=rm(t?.costMetal)??void 0,c=rm(t?.costOil)??void 0,l=t?.productionSeconds??void 0,u=l==null?up:`${String(Math.floor(l/3600)).padStart(2,`0`)}:${String(Math.floor(l%3600/60)).padStart(2,`0`)}:${String(l%60).padStart(2,`0`)}`,d=om.map((e,t)=>`<i class="dc-chip r-${t} none" title="${e}: ${up}">${sm[e]}</i>`).join(``),f=[[`gold`,n(s)],[`box`,n(c)],[`clock`,u]].map(([e,t])=>`<div class="dc-cost"><i class="dc-ic ${e}"></i><span>${t}</span></div>`).join(``);return`<div class="screen" id="vehicles" hidden>
     <div class="screen-fit"><div class="screen-panel dc">
       <div class="screen-head">
