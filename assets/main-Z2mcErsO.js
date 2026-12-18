@@ -3998,26 +3998,32 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
              x=0 y=-1 w=799 h=114 in src/data/spec/hud-top-layout.json). The value
              boxes inside it are measured from the plate itself: x 236/366/496/607/718,
              y 11, 71x37 each. Nothing here is placed by eye. -->
+        <!-- الشريط العلوي مبني بالكود على مقاسات T2 (١٢٨٠×٧٢٠): البلوك ٤٦ بكسل
+             (صف أول ٢٢ · فاصل ٤ · صف تاني ٢٠)، العرض بعرض الشاشة كامل،
+             وكلاستر ٦ أزرار ٢١×٢٤ على اليمين. البلاطة الأصلية (٧٩٩×١١٤) اتشالت. -->
         <div class="top-bar">
-          <img class="tb-plate" src="assets/ui/hud-top/shape2602__c2601_799x114.png" alt="" />
           <div class="tb-avatar"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="pbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43525b"/><stop offset="1" stop-color="#1a2227"/></linearGradient></defs><rect width="64" height="64" fill="url(#pbg)"/><path d="M12 64 q20 -26 40 0 z" fill="#4c5a4a"/><circle cx="32" cy="27" r="11" fill="#c9a780"/><path d="M20 24 q12 -13 24 0 q-1 -12 -12 -12 q-11 0 -12 12z" fill="#39432f"/><rect x="24" y="44" width="16" height="4" rx="1" fill="#2a3138"/></svg></div>
           <div class="tb-name">
             <span class="tb-pname">محمد ياسر</span>
             <span class="tb-level"><span class="tb-lv">LV</span> <b data-level-num dir="ltr">1</b></span>
           </div>
-          <div class="tb-cells">
+          <div class="tb-row tb-row1">
             <div class="tb-cell" data-cell="iron"><img class="tb-ico" src="assets/ui/res/metal.png" alt=""/><b data-val="iron" dir="ltr">0</b><i class="tb-plus">+</i></div>
             <div class="tb-cell" data-cell="oil"><img class="tb-ico" src="assets/ui/res/oil.png" alt=""/><b data-val="oil" dir="ltr">0</b><i class="tb-plus">+</i></div>
             <div class="tb-cell" data-cell="power"><img class="tb-ico" src="assets/ui/res/energy.png" alt=""/><b data-val="power" dir="ltr">0</b><i class="tb-plus">+</i></div>
           </div>
-          <div class="tb-cover"></div>
-          <div class="tb-row2">
-            <div class="tb-cell2 tb-cell2-medal"><img class="tb-ico" src="assets/ui/res/star.png" alt=""/><b data-val="medals" dir="ltr">0</b></div>
-            <div class="tb-cell2 tb-cell2-orange"><img class="tb-ico" src="assets/ui/res/tank.png" alt=""/><b data-val="ground" dir="ltr">0</b></div>
-            <div class="tb-cell2 tb-cell2-orange"><img class="tb-ico" src="assets/ui/res/plane.png" alt=""/><b data-val="air" dir="ltr">0</b></div>
+          <div class="tb-row tb-row2">
+            <div class="tb-cell2 tb-cell2-medal" data-cell="medals"><img class="tb-ico" src="assets/ui/res/star.png" alt=""/><b data-val="medals" dir="ltr">0</b></div>
+            <div class="tb-cell2 tb-cell2-orange" data-cell="ground"><img class="tb-ico" src="assets/ui/res/tank.png" alt=""/><b data-val="ground" dir="ltr">0</b></div>
+            <div class="tb-cell2 tb-cell2-orange" data-cell="air"><img class="tb-ico" src="assets/ui/res/plane.png" alt=""/><b data-val="air" dir="ltr">0</b></div>
           </div>
-            <div class="tb-cell2 tb-cell2-storage"><img class="tb-ico" src="assets/ui/res-r2-tank.png" alt=""/><b data-val="storage" dir="ltr">—/—</b></div>
-            <div class="tb-cell2 tb-cell2-unknown"><img class="tb-ico" src="assets/ui/petroleum.png" alt=""/><b dir="ltr">—/—</b></div>
+          <div class="tb-cluster">
+            <button class="tb-cbtn" data-cb="gear" title="إعدادات"><svg viewBox="0 0 24 24"><path d="M12 8.4a3.6 3.6 0 1 0 0 7.2 3.6 3.6 0 0 0 0-7.2zm9 3.6c0 .6-.05 1.15-.15 1.7l2.05 1.6-2 3.45-2.45-.95c-.85.7-1.8 1.25-2.85 1.6L15.2 22h-4l-.4-2.6c-1.05-.35-2-.9-2.85-1.6l-2.45.95-2-3.45 2.05-1.6a9.6 9.6 0 0 1 0-3.4L3.5 8.7l2-3.45 2.45.95c.85-.7 1.8-1.25 2.85-1.6L11.2 2h4l.4 2.6c1.05.35 2 .9 2.85 1.6l2.45-.95 2 3.45-2.05 1.6c.1.55.15 1.1.15 1.7z"/></svg></button>
+            <button class="tb-cbtn" data-cb="music" title="موسيقى"><svg viewBox="0 0 24 24"><path d="M19 3v11.2a3.4 3.4 0 1 1-2-3.1V6.2L10 8v9.6a3.4 3.4 0 1 1-2-3.1V5.5z"/></svg></button>
+            <button class="tb-cbtn" data-cb="sound" title="صوت"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zm12.5-1.6a5.4 5.4 0 0 1 0 9.2l-1-1.7a3.4 3.4 0 0 0 0-5.8zm2.2-3.4a9 9 0 0 1 0 16l-1-1.7a7 7 0 0 0 0-12.6z"/></svg></button>
+            <button class="tb-cbtn" data-cb="expand" title="تكبير"><svg viewBox="0 0 24 24"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"/></svg></button>
+            <button class="tb-cbtn" data-cb="search" title="بحث"><svg viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg></button>
+            <button class="tb-cbtn tb-cbtn-off" data-cb="off" title="غير متاح" disabled><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/></svg></button>
           </div>
         </div>
         <div class="tool-buttons">
