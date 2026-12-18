@@ -4302,7 +4302,7 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
     <div class="bpop-left">
       <div class="bpop-title"></div>
       <div class="bpop-stars"></div>
-      <button class="bpop-btn bpop-enter" data-act="enter">دخول</button>
+      <button class="bpop-btn bpop-enter" data-act="enter">ترقية</button>
       <button class="bpop-btn" data-act="upgrade">قم بتطوير</button>
       <button class="bpop-btn" data-act="rally" hidden>حدد نقطة التجمع</button>
       <button class="bpop-btn" data-act="move">حرك</button>
