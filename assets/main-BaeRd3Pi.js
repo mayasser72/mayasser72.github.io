@@ -4006,12 +4006,17 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
             <span class="tb-level"><span class="tb-lv">LV</span> <b data-level-num dir="ltr">1</b></span>
           </div>
           <div class="tb-cells">
-            <div class="tb-cell" data-cell="iron"><b data-val="iron" dir="ltr">0</b></div>
-            <div class="tb-cell" data-cell="oil"><b data-val="oil" dir="ltr">0</b></div>
-            <div class="tb-cell" data-cell="power"><b data-val="power" dir="ltr">0</b></div>
-            <div class="tb-cell" data-cell="ground"><b data-val="ground" dir="ltr">0</b></div>
-            <div class="tb-cell" data-cell="air"><b data-val="air" dir="ltr">0</b></div>
+            <div class="tb-cell" data-cell="iron"><img class="tb-ico" src="assets/ui/metal.png" alt=""/><b data-val="iron" dir="ltr">0</b><i class="tb-plus">+</i></div>
+            <div class="tb-cell" data-cell="oil"><img class="tb-ico" src="assets/ui/oil.png" alt=""/><b data-val="oil" dir="ltr">0</b><i class="tb-plus">+</i></div>
+            <div class="tb-cell" data-cell="power"><img class="tb-ico" src="assets/ui/res-r1-bolt.png" alt=""/><b data-val="power" dir="ltr">0</b><i class="tb-plus">+</i></div>
+            <div class="tb-cell" data-cell="ground"><img class="tb-ico" src="assets/ui/res-r2-tank.png" alt=""/><b data-val="ground" dir="ltr">0</b><i class="tb-plus">+</i></div>
+            <div class="tb-cell" data-cell="air"><img class="tb-ico" src="assets/ui/res-r2-plane.png" alt=""/><b data-val="air" dir="ltr">0</b><i class="tb-plus">+</i></div>
 
+          </div>
+          <div class="tb-row2">
+            <div class="tb-cell2 tb-cell2-medal"><img class="tb-ico" src="assets/ui/res-r2-star.png" alt=""/><b data-val="medals" dir="ltr">0</b></div>
+            <div class="tb-cell2 tb-cell2-storage"><img class="tb-ico" src="assets/ui/res-r2-tank.png" alt=""/><b data-val="storage" dir="ltr">—/—</b></div>
+            <div class="tb-cell2 tb-cell2-unknown"><img class="tb-ico" src="assets/ui/petroleum.png" alt=""/><b dir="ltr">—/—</b></div>
           </div>
         </div>
         <div class="tool-buttons">
