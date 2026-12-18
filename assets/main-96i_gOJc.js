@@ -4117,8 +4117,7 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
       ${e_(e.stars)}
     </div>
     <div class="slot-right">
-      <div class="slot-name">${e.name}</div>
-      ${e.latin?`<div class="slot-latin">${e.latin}</div>`:``}
+      <div class="slot-name"${e.latin?` title="${e.latin}"`:``}>${e.name}</div>
       ${r?``:r_(a,sg(t,n))}
     </div>
   </div>`}function a_(e,t,n){let r=e[n],i=t===`person`?rg[n]:ig[n],a=sg(t,n);return`<aside class="screen-detail" data-detail="${t}">
