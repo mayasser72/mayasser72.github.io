@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 30" width="26" height="30" shape-rendering="geometricPrecision">
+ <rect x="0.9" y="0.9" width="24.2" height="28.2" rx="3" fill="#1a1d22"/>
+ <rect x="0.9" y="0.9" width="24.2" height="28.2" rx="3" fill="none" stroke="#9a9a92" stroke-width="1.6"/>
+ <rect x="2.6" y="2.6" width="20.8" height="24.8" rx="2" fill="#101318"/>
+<rect x="12.1" y="6.2" width="1.8" height="4.4" rx=".5" fill="#e8871a" transform="rotate(0 13 13)"/><rect x="12.1" y="6.2" width="1.8" height="4.4" rx=".5" fill="#e8871a" transform="rotate(45 13 13)"/><rect x="12.1" y="6.2" width="1.8" height="4.4" rx=".5" fill="#e8871a" transform="rotate(90 13 13)"/><rect x="12.1" y="6.2" width="1.8" height="4.4" rx=".5" fill="#e8871a" transform="rotate(135 13 13)"/><rect x="12.1" y="6.2" width="1.8" height="4.4" rx=".5" fill="#e8871a" transform="rotate(180 13 13)"/><rect x="12.1" y="6.2" width="1.8" height="4.4" rx=".5" fill="#e8871a" transform="rotate(225 13 13)"/><rect x="12.1" y="6.2" width="1.8" height="4.4" rx=".5" fill="#e8871a" transform="rotate(270 13 13)"/><rect x="12.1" y="6.2" width="1.8" height="4.4" rx=".5" fill="#e8871a" transform="rotate(315 13 13)"/>
+ <circle cx="13" cy="13" r="4.6" fill="none" stroke="#e8871a" stroke-width="2.2"/>
+ <circle cx="13" cy="13" r="1.6" fill="#e8871a"/>
+</svg>

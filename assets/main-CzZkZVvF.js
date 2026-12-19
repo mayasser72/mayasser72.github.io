@@ -4244,14 +4244,27 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
           <b class="tb-val" data-cell="air" data-val="air" dir="ltr">0</b>
           <b class="tb-val tb-val-lvl" data-level-num dir="ltr">1</b>
         </div>
+          <!-- شبكة ٢×٣ (٣ أعمدة × صفين) من docs/frames/base-hud-zA_cGaxirAU-12s.json
+               عند [1180,5,1268,100]: الترس والنوتة والسماعة في الصف الأول،
+               والتكبير والعدسة وبلاطة مطفية في التاني. المستطيلات مقيسة من
+               الفريم، والأيقونات مرسومة SVG نضيفة (public/assets/ui/sys-icons/)
+               مش قصاصات مكبّرة. اللون (برتقاني = شغّال، رمادي = مقفول) هو لون
+               الفريم نفسه — مش فلتر علينا. -->
           <div class="tb-cluster">
-            <button class="tb-cbtn" data-cb="gear" title="إعدادات"><svg viewBox="0 0 24 24"><path d="M12 8.4a3.6 3.6 0 1 0 0 7.2 3.6 3.6 0 0 0 0-7.2zm9 3.6c0 .6-.05 1.15-.15 1.7l2.05 1.6-2 3.45-2.45-.95c-.85.7-1.8 1.25-2.85 1.6L15.2 22h-4l-.4-2.6c-1.05-.35-2-.9-2.85-1.6l-2.45.95-2-3.45 2.05-1.6a9.6 9.6 0 0 1 0-3.4L3.5 8.7l2-3.45 2.45.95c.85-.7 1.8-1.25 2.85-1.6L11.2 2h4l.4 2.6c1.05.35 2 .9 2.85 1.6l2.45-.95 2 3.45-2.05 1.6c.1.55.15 1.1.15 1.7z"/></svg></button>
-            <button class="tb-cbtn" data-cb="music" title="موسيقى"><svg viewBox="0 0 24 24"><path d="M19 3v11.2a3.4 3.4 0 1 1-2-3.1V6.2L10 8v9.6a3.4 3.4 0 1 1-2-3.1V5.5z"/></svg></button>
-            <button class="tb-cbtn" data-cb="sound" title="صوت"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zm12.5-1.6a5.4 5.4 0 0 1 0 9.2l-1-1.7a3.4 3.4 0 0 0 0-5.8zm2.2-3.4a9 9 0 0 1 0 16l-1-1.7a7 7 0 0 0 0-12.6z"/></svg></button>
-            <button class="tb-cbtn" data-cb="expand" title="تكبير"><svg viewBox="0 0 24 24"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"/></svg></button>
-            <button class="tb-cbtn" data-cb="search" title="بحث"><svg viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg></button>
-            <button class="tb-cbtn tb-cbtn-off" data-cb="off" title="غير متاح" disabled><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/></svg></button>
+            <button class="tb-cbtn" data-cb="gear" title="إعدادات"><img src="/assets/ui/sys-icons/gear.svg" alt=""></button>
+            <button class="tb-cbtn" data-cb="music" title="موسيقى"><img src="/assets/ui/sys-icons/music.svg" alt=""></button>
+            <button class="tb-cbtn" data-cb="sound" title="صوت"><img src="/assets/ui/sys-icons/speaker.svg" alt=""></button>
+            <button class="tb-cbtn" data-cb="expand" title="تكبير"><img src="/assets/ui/sys-icons/expand.svg" alt=""></button>
+            <button class="tb-cbtn" data-cb="search" title="بحث"><img src="/assets/ui/sys-icons/zoom.svg" alt=""></button>
+            <button class="tb-cbtn tb-cbtn-off" data-cb="off" title="غير متاح" disabled><img src="/assets/ui/sys-icons/off.svg" alt=""></button>
           </div>
+          <!-- الزرارين المستديرين على الحرف اليمين [1185,498,1248,558] و
+               [1185,562,1248,622]. مفيش فريم بيوري أي واحد منهم مضغوط،
+               فوظيفتهم مجهولة — عناصر ساكنة (disabled) مش أزرار بتوعد بحاجة.
+               الحلقة والقرص والجليف مرسومين (public/assets/ui/round/) على مقاس
+               المستطيل المقيس ٦٣×٦٠. -->
+          <button class="edge-round edge-round-1" type="button" disabled title="غير متاح"><img src="/assets/ui/round/crane.svg" alt=""></button>
+          <button class="edge-round edge-round-2" type="button" disabled title="غير متاح"><img src="/assets/ui/round/hand.svg" alt=""></button>
         <!-- طور الهجوم: نفس الشريط بمصدر بيانات تاني (العدو). كل مستطيل هنا
              مقاس من فريم pO1WKBHbIBk ثانية 47 (1280×720) ومكتوب بنسبه في
              styles.css؛ الصور نفسها مقصوصة من الفريم وأرقامه اتشالت بكسليًا
@@ -4273,15 +4286,16 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
         <!-- عمود الشمال: ست خانات، أيقونة + تسمية. المستطيلات من
              docs/frames/base-hud-zA_cGaxirAU-12s.json (فريم 1280×720 ⇒ بكسل =
              بكسل): العمود [5,255,200,500]، وكل تسمية محاذية لليمين على x=190.
-             الأيقونات مقصوصة من نفس الفريم في public/assets/ui/left-col/.
+             الأيقونات مرسومة SVG نضيفة (public/assets/ui/left-col/*.svg) بنفس المقاسات
+             المقيسة — مش قصاصات فريم مكبّرة، عشان تفضل حادة على أي تكبير.
              الوظائف مش موثّقة في أي فريم — عناصر ساكنة، مش أزرار. -->
         <div class="left-col">
-          <div class="lc-cell" style="--y0:254;--y1:284"><img src="/assets/ui/left-col/camp.png" alt=""><em>المعسكر</em></div>
-          <div class="lc-cell" style="--y0:300;--y1:326"><img src="/assets/ui/left-col/naval.png" alt=""><em>المنشآت البحرية</em></div>
-          <div class="lc-cell" style="--y0:341;--y1:365"><img src="/assets/ui/left-col/airfield.png" alt=""><em>المطار الحربي</em></div>
-          <div class="lc-cell" style="--y0:390;--y1:420"><img src="/assets/ui/left-col/aircenter.png" alt=""><em>مركز الطيران</em></div>
-          <div class="lc-cell" style="--y0:432;--y1:460"><img src="/assets/ui/left-col/academy.png" alt=""><em>اكاديمية التدريب</em></div>
-          <div class="lc-cell" style="--y0:476;--y1:505"><img src="/assets/ui/left-col/coast.png" alt=""><em>الساحل</em></div>
+          <div class="lc-cell" style="--y0:254;--y1:284"><img src="/assets/ui/left-col/camp.svg" alt=""><em>المعسكر</em></div>
+          <div class="lc-cell" style="--y0:300;--y1:326"><img src="/assets/ui/left-col/naval.svg" alt=""><em>المنشآت البحرية</em></div>
+          <div class="lc-cell" style="--y0:341;--y1:365"><img src="/assets/ui/left-col/airfield.svg" alt=""><em>المطار الحربي</em></div>
+          <div class="lc-cell" style="--y0:390;--y1:420"><img src="/assets/ui/left-col/aircenter.svg" alt=""><em>مركز الطيران</em></div>
+          <div class="lc-cell" style="--y0:432;--y1:460"><img src="/assets/ui/left-col/academy.svg" alt=""><em>اكاديمية التدريب</em></div>
+          <div class="lc-cell" style="--y0:476;--y1:505"><img src="/assets/ui/left-col/coast.svg" alt=""><em>الساحل</em></div>
         </div>
         <div class="tool-buttons">
           <button class="tool-btn tool-gold" data-action="build"><span>⚒</span><em>بناء</em></button>
