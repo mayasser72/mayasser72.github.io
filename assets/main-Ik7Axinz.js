@@ -4805,9 +4805,11 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
       <div class="dl-inner"></div>
       <div class="dl-month">${l4[t.month]??``}</div>
       <div class="dl-grid">${r}</div>
+      <!-- نص الأصل حرفيًا من فريم KUdxNTXJ34w @٢٢٩٫٥ث: «تم تسجيل الدخول لهذا اليوم 0»
+           و«لم يتم تسجيل الدخول لهذا اليوم 18». الصياغة القديمة («لمدة … أيام») كانت بتاعتنا. -->
       <div class="dl-counters">
-        <div>لقد قمت بتسجيل الدخول لمدة <b class="dl-streak">${a}</b> أيام</div>
-        <div>لم تقم بتسجيل الدخول لمدة <b>${Math.max(0,o)}</b> أيام</div>
+        <div>تم تسجيل الدخول لهذا اليوم <b class="dl-streak">${a}</b></div>
+        <div>لم يتم تسجيل الدخول لهذا اليوم <b>${Math.max(0,o)}</b></div>
       </div>
       <div class="dl-chest-row">${i}</div>
       <button class="dl-ok" type="button">حسناً</button>
