@@ -75,7 +75,14 @@
    "size": 100,
    "maxLevel": 12,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    5
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -301,7 +308,14 @@
    "size": 100,
    "maxLevel": 12,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    5
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -527,7 +541,14 @@
    "size": 100,
    "maxLevel": 37,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -1253,7 +1274,14 @@
    "size": 100,
    "maxLevel": 37,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -1979,7 +2007,14 @@
    "size": 190,
    "maxLevel": 6,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -2103,7 +2138,14 @@
    "size": 120,
    "maxLevel": 16,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -2397,7 +2439,9 @@
    "size": 10,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -2420,7 +2464,9 @@
    "size": 120,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -2443,7 +2489,14 @@
    "size": 120,
    "maxLevel": 1,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -2487,7 +2540,14 @@
    "size": 120,
    "maxLevel": 1,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -2531,7 +2591,14 @@
    "size": 120,
    "maxLevel": 1,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -2570,7 +2637,9 @@
    "size": 80,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -2593,7 +2662,14 @@
    "size": 120,
    "maxLevel": 10,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -2790,7 +2866,14 @@
    "size": 190,
    "maxLevel": 31,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -3533,7 +3616,9 @@
    "size": 200,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -3556,7 +3641,9 @@
    "size": 80,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -3579,7 +3666,14 @@
    "size": 50,
    "maxLevel": 4,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    40,
+    50,
+    60,
+    70,
+    80,
+    80
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -3669,7 +3763,9 @@
    "size": 50,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -3692,7 +3788,14 @@
    "size": 120,
    "maxLevel": 4,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -3782,7 +3885,14 @@
    "size": 64,
    "maxLevel": 45,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -4644,7 +4754,14 @@
    "size": 64,
    "maxLevel": 45,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -5506,7 +5623,14 @@
    "size": 120,
    "maxLevel": 5,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    2,
+    2,
+    2
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -5638,7 +5762,14 @@
    "size": null,
    "maxLevel": 10,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    2
+   ],
    "status": "blocked",
    "blockedBy": [
     "L1: بيطلب #14 مستوى 99 وأقصاه 31"
@@ -5832,7 +5963,14 @@
    "size": 50,
    "maxLevel": 6,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    18,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -5956,7 +6094,14 @@
    "size": null,
    "maxLevel": 10,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    2
+   ],
    "status": "blocked",
    "blockedBy": [
     "L1: بيطلب #14 مستوى 99 وأقصاه 31"
@@ -6150,7 +6295,14 @@
    "size": null,
    "maxLevel": 10,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -6342,7 +6494,9 @@
    "size": 190,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -6365,7 +6519,9 @@
    "size": 80,
    "maxLevel": 1,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -6404,7 +6560,14 @@
    "size": 120,
    "maxLevel": 10,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -6596,7 +6759,14 @@
    "size": 120,
    "maxLevel": 10,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -6793,7 +6963,14 @@
    "size": null,
    "maxLevel": 10,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -6985,7 +7162,14 @@
    "size": null,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -7008,7 +7192,14 @@
    "size": null,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -7031,7 +7222,14 @@
    "size": null,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -7054,7 +7252,14 @@
    "size": null,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -7077,7 +7282,14 @@
    "size": null,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -7100,7 +7312,14 @@
    "size": null,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -7123,7 +7342,14 @@
    "size": null,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -7146,7 +7372,14 @@
    "size": null,
    "maxLevel": 0,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "blocked",
    "blockedBy": [
     "مفيش بيانات مستويات (costs فاضي)"
@@ -7169,7 +7402,9 @@
    "size": 190,
    "maxLevel": 1,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -7202,7 +7437,14 @@
    "size": 64,
    "maxLevel": 20,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -7564,7 +7806,15 @@
    "size": 120,
    "maxLevel": 6,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -7688,7 +7938,14 @@
    "size": 64,
    "maxLevel": 1,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    6
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -7730,7 +7987,14 @@
    "size": 64,
    "maxLevel": 1,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    2,
+    2,
+    4,
+    5,
+    6,
+    6
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -7772,7 +8036,14 @@
    "size": 120,
    "maxLevel": 10,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -7964,7 +8235,23 @@
    "size": 120,
    "maxLevel": 15,
    "playerLevelGate": 15,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -8241,7 +8528,20 @@
    "size": null,
    "maxLevel": 12,
    "playerLevelGate": 25,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -8401,7 +8701,20 @@
    "size": null,
    "maxLevel": 12,
    "playerLevelGate": 25,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -8591,7 +8904,20 @@
    "size": null,
    "maxLevel": 12,
    "playerLevelGate": 25,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -8781,7 +9107,20 @@
    "size": null,
    "maxLevel": 12,
    "playerLevelGate": 25,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -8971,7 +9310,20 @@
    "size": null,
    "maxLevel": 12,
    "playerLevelGate": 25,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -9161,7 +9513,20 @@
    "size": null,
    "maxLevel": 12,
    "playerLevelGate": 25,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -9351,7 +9716,14 @@
    "size": 64,
    "maxLevel": 12,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    2,
+    3,
+    4
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -9577,7 +9949,14 @@
    "size": 64,
    "maxLevel": 20,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -9939,7 +10318,14 @@
    "size": 50,
    "maxLevel": 1,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -9978,7 +10364,14 @@
    "size": 120,
    "maxLevel": 5,
    "playerLevelGate": 10,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -10085,7 +10478,20 @@
    "size": null,
    "maxLevel": 12,
    "playerLevelGate": 25,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -10275,7 +10681,20 @@
    "size": null,
    "maxLevel": 12,
    "playerLevelGate": 25,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -10465,7 +10884,14 @@
    "size": 120,
    "maxLevel": 5,
    "playerLevelGate": 10,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -10572,7 +10998,14 @@
    "size": 120,
    "maxLevel": 12,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -10798,7 +11231,14 @@
    "size": 190,
    "maxLevel": 6,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -10922,7 +11362,14 @@
    "size": 50,
    "maxLevel": 6,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    12,
+    12,
+    12
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -11046,7 +11493,14 @@
    "size": 50,
    "maxLevel": 6,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    0,
+    0,
+    12,
+    12,
+    12
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -11170,7 +11624,14 @@
    "size": null,
    "maxLevel": 10,
    "playerLevelGate": 20,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -11362,7 +11823,14 @@
    "size": 120,
    "maxLevel": 1,
    "playerLevelGate": 17,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
@@ -11401,7 +11869,14 @@
    "size": 100,
    "maxLevel": 1,
    "playerLevelGate": null,
-   "maxCountByCommandCenterLevel": null,
+   "maxCountByCommandCenterLevel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
    "status": "ready",
    "blockedBy": [],
    "source": {
