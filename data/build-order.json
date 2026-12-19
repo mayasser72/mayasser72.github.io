@@ -1,0 +1,338 @@
+[
+ {
+  "seq": 1,
+  "id": 14,
+  "name": "Command Center",
+  "nameAr": "مركز القيادة",
+  "atCC": 31
+ },
+ {
+  "seq": 2,
+  "id": 1,
+  "name": "Metal Factory",
+  "nameAr": "مصنع الحديد",
+  "atCC": 31
+ },
+ {
+  "seq": 3,
+  "id": 2,
+  "name": "Oil Pump",
+  "nameAr": "مضخة النفط",
+  "atCC": 31
+ },
+ {
+  "seq": 4,
+  "id": 3,
+  "name": "Metal Storage",
+  "nameAr": "مخزن الحديد",
+  "atCC": 31
+ },
+ {
+  "seq": 5,
+  "id": 4,
+  "name": "Oil Storage",
+  "nameAr": "مخزن النفط",
+  "atCC": 31
+ },
+ {
+  "seq": 6,
+  "id": 6,
+  "name": "Power Plant",
+  "nameAr": "محطة توليد الطاقة",
+  "atCC": 31
+ },
+ {
+  "seq": 7,
+  "id": 11,
+  "name": "War Room",
+  "nameAr": "غرفة الحرب",
+  "atCC": 31
+ },
+ {
+  "seq": 8,
+  "id": 17,
+  "name": "Wall",
+  "nameAr": "السور",
+  "atCC": 31
+ },
+ {
+  "seq": 9,
+  "id": 20,
+  "name": "Mortar Tower",
+  "nameAr": "برج الراجمات",
+  "atCC": 31
+ },
+ {
+  "seq": 10,
+  "id": 21,
+  "name": "Gun Turret",
+  "nameAr": "برج الرشاش",
+  "atCC": 31
+ },
+ {
+  "seq": 11,
+  "id": 24,
+  "name": "Light Mine",
+  "nameAr": "لغم أرضي",
+  "atCC": 31
+ },
+ {
+  "seq": 12,
+  "id": 26,
+  "name": "Academy",
+  "nameAr": "أكاديمية التدريب",
+  "atCC": 31
+ },
+ {
+  "seq": 13,
+  "id": 28,
+  "name": "Radio Tower",
+  "nameAr": "برج الراديو",
+  "atCC": 31
+ },
+ {
+  "seq": 14,
+  "id": 29,
+  "name": "Barracks",
+  "nameAr": "المعسكر",
+  "atCC": 31
+ },
+ {
+  "seq": 15,
+  "id": 31,
+  "name": "Tech Center",
+  "nameAr": "مركز التطوير",
+  "atCC": 31
+ },
+ {
+  "seq": 16,
+  "id": 41,
+  "name": "Yellow_Gnu",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 17,
+  "id": 43,
+  "name": "Mortar Tower",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 18,
+  "id": 44,
+  "name": "Gun Turret",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 19,
+  "id": 54,
+  "name": "Mortar Tower",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 20,
+  "id": 55,
+  "name": "Trap",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 21,
+  "id": 56,
+  "name": "Heroes Center",
+  "nameAr": "مركز الأبطال",
+  "atCC": 31
+ },
+ {
+  "seq": 22,
+  "id": 59,
+  "name": "War College",
+  "nameAr": "كلية الحرب",
+  "atCC": 31
+ },
+ {
+  "seq": 23,
+  "id": 65,
+  "name": "Guild",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 24,
+  "id": 66,
+  "name": "The tree",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 25,
+  "id": 5,
+  "name": "Mine Factory",
+  "nameAr": "مصنع الألغام",
+  "atCC": 31
+ },
+ {
+  "seq": 26,
+  "id": 13,
+  "name": "Airfield",
+  "nameAr": "المطار الحربي",
+  "atCC": 31
+ },
+ {
+  "seq": 27,
+  "id": 19,
+  "name": "Go-Go Bar",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 28,
+  "id": 22,
+  "name": "Bunker",
+  "nameAr": "الدشمة",
+  "atCC": 31
+ },
+ {
+  "seq": 29,
+  "id": 30,
+  "name": "War Factory",
+  "nameAr": "المصنع الحربي",
+  "atCC": 31
+ },
+ {
+  "seq": 30,
+  "id": 42,
+  "name": "War Room",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 31,
+  "id": 45,
+  "name": "SlaveRoom",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 32,
+  "id": 46,
+  "name": "Group camp",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 33,
+  "id": 64,
+  "name": "Arms Center",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 34,
+  "id": 9,
+  "name": "Junkyard",
+  "nameAr": "ساحة الخردة",
+  "atCC": 31
+ },
+ {
+  "seq": 35,
+  "id": 10,
+  "name": "Blueprints",
+  "nameAr": "المخططات",
+  "atCC": 31
+ },
+ {
+  "seq": 36,
+  "id": 53,
+  "name": "LaserTower",
+  "nameAr": "برج الليزر",
+  "atCC": 31
+ },
+ {
+  "seq": 37,
+  "id": 60,
+  "name": "French Cannon",
+  "nameAr": null,
+  "atCC": 31
+ },
+ {
+  "seq": 38,
+  "id": 61,
+  "name": "Trap Factory",
+  "nameAr": "مصنع الأفخاخ",
+  "atCC": 31
+ },
+ {
+  "seq": 39,
+  "id": 62,
+  "name": "Standstill Trap",
+  "nameAr": "فخ التعطيل",
+  "atCC": 31
+ },
+ {
+  "seq": 40,
+  "id": 63,
+  "name": "Blast Trap",
+  "nameAr": "فخ الانفجار",
+  "atCC": 31
+ },
+ {
+  "seq": 41,
+  "id": 47,
+  "name": "Tower of Pisa",
+  "nameAr": "برج بيزا",
+  "atCC": 31
+ },
+ {
+  "seq": 42,
+  "id": 48,
+  "name": "Eiffel",
+  "nameAr": "برج إيفل",
+  "atCC": 31
+ },
+ {
+  "seq": 43,
+  "id": 49,
+  "name": "BigBen",
+  "nameAr": "بيج بن",
+  "atCC": 31
+ },
+ {
+  "seq": 44,
+  "id": 50,
+  "name": "Liberty",
+  "nameAr": "تمثال الحرية",
+  "atCC": 31
+ },
+ {
+  "seq": 45,
+  "id": 51,
+  "name": "RedSquare",
+  "nameAr": "الميدان الأحمر",
+  "atCC": 31
+ },
+ {
+  "seq": 46,
+  "id": 52,
+  "name": "StateBuilding",
+  "nameAr": "مبنى الدولة",
+  "atCC": 31
+ },
+ {
+  "seq": 47,
+  "id": 57,
+  "name": "RedSquare",
+  "nameAr": "الميدان الأحمر ٢",
+  "atCC": 31
+ },
+ {
+  "seq": 48,
+  "id": 58,
+  "name": "StateBuilding",
+  "nameAr": "مبنى الدولة ٢",
+  "atCC": 31
+ }
+]
