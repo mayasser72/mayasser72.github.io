@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 34" width="40" height="34" shape-rendering="geometricPrecision">
- <!-- مرسوم يدويًا من فريم base-hud-zA_cGaxirAU-12s عند مستطيل الخانة نفسه. -->
+ <!-- حصن: شرفات وباب -->
  <rect x="1" y="1" width="38" height="32" rx="1.5" fill="#0d1620"/>
  <rect x="1" y="1" width="38" height="32" rx="1.5" fill="none" stroke="#e07b18" stroke-width="2"/>
- <!-- حصن: شرفات وباب -->
- <path d="M9.6 11.6h4.4v3.2h3.9v-3.2h4.2v3.2h3.9v-3.2h4.4v17.4H9.6z" fill="#f2b21a"/>
- <path d="M16.9 29v-5.8a3.1 3.1 0 0 1 6.2 0V29z" fill="#0d1620"/>
+ <path d="M8.2 11.4h5v3.4h4.2v-3.4h5.2v3.4h4.2v-3.4h5v17.6H8.2z" fill="#f2b21a"/>
+ <path d="M16.6 29v-6a3.4 3.4 0 0 1 6.8 0v6z" fill="#0d1620"/>
 </svg>

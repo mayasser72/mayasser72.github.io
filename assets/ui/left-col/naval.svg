@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 34" width="40" height="34" shape-rendering="geometricPrecision">
- <!-- مرسوم يدويًا من فريم base-hud-zA_cGaxirAU-12s عند مستطيل الخانة نفسه. -->
  <rect x="1" y="1" width="38" height="32" rx="1.5" fill="#0d1620"/>
  <rect x="1" y="1" width="38" height="32" rx="1.5" fill="none" stroke="#e07b18" stroke-width="2"/>
- <!-- بارجة: بدن وبرج ومدفع -->
- <path d="M7.4 23.6h25.2l-3.1 5.6H10.5z" fill="#f2b21a"/>
- <path d="M8.4 29.2h23.2" stroke="#0d1620" stroke-width="1"/>
- <rect x="14.4" y="19.4" width="8.2" height="4.2" rx="0.8" fill="#ffc93a"/>
- <rect x="23.6" y="18.2" width="3" height="5.4" fill="#ffc93a"/>
- <rect x="10.6" y="16.2" width="7.4" height="3.2" rx="1.1" fill="#f2b21a"/>
- <rect x="17.8" y="17" width="7.6" height="1.6" rx="0.8" fill="#f2b21a"/>
+ <!-- دبابة (مش سفينة): برج ومدفع وبدن وجنزير بعجل. الفريم بيوري دبابة
+      والتسمية «المنشآت البحرية» — بنرسم اللي في الفريم مش اللي التسمية بتقول عليه. -->
+ <path d="M12.6 17.8a7.4 6.4 0 0 1 14.8 0z" fill="#ffc93a"/>
+ <rect x="26.4" y="14.2" width="10" height="2.2" rx="1.1" fill="#f2b21a"/>
+ <rect x="8" y="17.6" width="24" height="4.6" rx="1" fill="#f2b21a"/>
+ <rect x="7" y="22.4" width="26" height="6" rx="3" fill="#e0a010"/>
+ <circle cx="12" cy="25.4" r="1.6" fill="#0d1620"/>
+ <circle cx="17.4" cy="25.4" r="1.6" fill="#0d1620"/>
+ <circle cx="22.6" cy="25.4" r="1.6" fill="#0d1620"/>
+ <circle cx="28" cy="25.4" r="1.6" fill="#0d1620"/>
 </svg>
