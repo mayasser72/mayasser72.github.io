@@ -4743,6 +4743,7 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
       <span class="dl-chest-label">يوم ${e}</span>
     </div>`).join(``),a=t.state.streak,o=t.today-1-t.state.claimedDays.filter(e=>e<t.today).length;n.innerHTML=`
     <div class="dl-panel" role="dialog" aria-modal="true">
+      <div class="dl-frame"></div>
       <div class="dl-banner">الدخول اليومي</div>
       <div class="dl-inner"></div>
       <div class="dl-month">${c4[t.month]??``}</div>
