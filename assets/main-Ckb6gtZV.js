@@ -4046,6 +4046,10 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
           <div class="mb-list"></div>
         </div>
         <div class="unit-strip">
+          <!-- visual-only: the original's bottom strip is six EMPTY slots labelled «No. 1»…«No. 6»
+               (frame hud_full_nowindow, y≈505-528). They carry no data and no click handler;
+               see docs/hud-gaps.md. Do not bind them to anything without a new decision. -->
+          <div class="unit-slots" aria-hidden="true">${[1,2,3,4,5,6].map(e=>`<div class="unit-slot"><span>No. ${e}</span></div>`).join(``)}</div>
           <button class="page-arrow" data-page="-1">›</button>
           <div class="cards"></div>
           <button class="page-arrow" data-page="1">‹</button>
