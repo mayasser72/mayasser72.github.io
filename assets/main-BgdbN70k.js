@@ -4557,12 +4557,13 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
 .dcb-screen{position:absolute;inset:0;z-index:60;pointer-events:auto;display:flex;align-items:center;justify-content:center;
   background:rgba(6,9,11,.72);direction:rtl;font-family:inherit}
 .dcb-panel{position:relative;width:min(94%,900px);max-height:90%;overflow:hidden;
-  border:40px solid transparent;
-  /* الشريط الفاتح فوق شمال: الحلقة المعدنية (panel-ring.png) هي أنسب أصل
-     عندنا بس حافتها العلوية فيها لمعة، وشرحة الزاوية فيها وصلة معدن فاتحة
-     بتبان مربع أبيض عند ٤٠px. جرّبنا round فطلعت حافة مبلّطة خشنة — رجعنا
-     لـstretch. الإصلاح الحقيقي محتاج إطار بانل القواعد نفسه من الأصل. */
-  border-image:url('./assets/ui/daily-login/panel-ring.png') 40 stretch;
+  /* **إطار 9-slice من أصل اللعبة: infobg9scale.png (٥٠×٥٠ RGBA).**
+     الزاوية بتوصل عتامة كاملة عند ≈١٣px من الحرف، والحافة الوسطى شريط عتامة
+     ثابت من x=5 لـx=44 ⇒ slice: 13. قبل كده كان panel-ring.png (إطار لوحة
+     الدخول اليومي) بـslice ٤٠ — الشريحة أكبر من الصورة نفسها (٥٠×٥٠) فطلعت
+     وصلة معدن فاتحة ولمعة مقطوعة عند الزاوية الشمال-فوق. */
+  border:13px solid transparent;
+  border-image:url('./assets/ui/infobg9scale.png') 13 stretch;
   background:#2f2f2f;padding:0}
 .dcb-inner{max-height:calc(90vh - 80px);overflow-y:auto;overflow-x:hidden;padding:6px 6px 6px;
   scrollbar-width:thin;scrollbar-color:#5f5f5f #232323}
