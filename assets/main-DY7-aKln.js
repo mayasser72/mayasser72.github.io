@@ -4270,6 +4270,19 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
           <div class="atk-plate" data-atk-plate></div>
           <div class="atk-destroy"><i data-atk-fill></i><span data-atk-text></span></div>
         </div>
+        <!-- عمود الشمال: ست خانات، أيقونة + تسمية. المستطيلات من
+             docs/frames/base-hud-zA_cGaxirAU-12s.json (فريم 1280×720 ⇒ بكسل =
+             بكسل): العمود [5,255,200,500]، وكل تسمية محاذية لليمين على x=190.
+             الأيقونات مقصوصة من نفس الفريم في public/assets/ui/left-col/.
+             الوظائف مش موثّقة في أي فريم — عناصر ساكنة، مش أزرار. -->
+        <div class="left-col">
+          <div class="lc-cell" style="--y0:254;--y1:284"><img src="/assets/ui/left-col/camp.png" alt=""><em>المعسكر</em></div>
+          <div class="lc-cell" style="--y0:300;--y1:326"><img src="/assets/ui/left-col/naval.png" alt=""><em>المنشآت البحرية</em></div>
+          <div class="lc-cell" style="--y0:341;--y1:365"><img src="/assets/ui/left-col/airfield.png" alt=""><em>المطار الحربي</em></div>
+          <div class="lc-cell" style="--y0:390;--y1:420"><img src="/assets/ui/left-col/aircenter.png" alt=""><em>مركز الطيران</em></div>
+          <div class="lc-cell" style="--y0:432;--y1:460"><img src="/assets/ui/left-col/academy.png" alt=""><em>اكاديمية التدريب</em></div>
+          <div class="lc-cell" style="--y0:476;--y1:505"><img src="/assets/ui/left-col/coast.png" alt=""><em>الساحل</em></div>
+        </div>
         <div class="tool-buttons">
           <button class="tool-btn tool-gold" data-action="build"><span>⚒</span><em>بناء</em></button>
           <button class="tool-btn tool-gold" data-action="battle"><span>⚔</span><em>معركة</em></button>
