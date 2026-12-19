@@ -4291,11 +4291,11 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
              الوظائف مش موثّقة في أي فريم — عناصر ساكنة، مش أزرار. -->
         <div class="left-col">
           <div class="lc-cell" style="--y0:254;--y1:284"><img src="/assets/ui/left-col/camp.svg" alt=""><em>المعسكر</em></div>
-          <div class="lc-cell" style="--y0:300;--y1:326"><img src="/assets/ui/left-col/naval.svg" alt=""><em>المنشآت البحرية</em></div>
+          <div class="lc-cell" style="--y0:300;--y1:326"><img src="/assets/ui/left-col/arsenal.svg" alt=""><em>المصنع الحربي</em></div>
           <div class="lc-cell" style="--y0:341;--y1:365"><img src="/assets/ui/left-col/airfield.svg" alt=""><em>المطار الحربي</em></div>
-          <div class="lc-cell" style="--y0:390;--y1:420"><img src="/assets/ui/left-col/aircenter.svg" alt=""><em>مركز الطيران</em></div>
+          <div class="lc-cell" style="--y0:390;--y1:420"><img src="/assets/ui/left-col/tech.svg" alt=""><em>مركز التطوير</em></div>
           <div class="lc-cell" style="--y0:432;--y1:460"><img src="/assets/ui/left-col/academy.svg" alt=""><em>اكاديمية التدريب</em></div>
-          <div class="lc-cell" style="--y0:476;--y1:505"><img src="/assets/ui/left-col/coast.svg" alt=""><em>الساحل</em></div>
+          <div class="lc-cell" style="--y0:476;--y1:505"><img src="/assets/ui/left-col/buildings.svg" alt=""><em>المباني</em></div>
         </div>
         <div class="tool-buttons">
           <button class="tool-btn tool-gold" data-action="build"><span>⚒</span><em>بناء</em></button>
