@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#232a2f" />
+    <meta http-equiv="cache-control" content="no-store" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23232a2f'/%3E%3C/svg%3E" />
+    <title>نداء الحرب — نموذج أولي</title>
+    <script type="module" crossorigin src="./assets/main-526L_6Dj.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BonPLR5H.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-E2WFUPz1.css">
+  </head>
+  <body>
+    <!-- The game canvas fills the window; the HUD lives on the fixed 950x730 stage.
+         Both are driven by the same stage rect in src/ui/stage.ts. -->
+    <!-- One fixed 1440x1080 design window, scaled to fit whatever screen opens it
+         (Mohamed, 7:01pm: the PC build, fitted, never re-laid-out for the browser). -->
+    <div id="rotate-hint" aria-hidden="true">
+      <div class="rot-frame">
+        <div class="rot-icon"></div>
+        <div class="rot-title">لف الموبايل بالعرض</div>
+        <div class="rot-sub">اللعبة مبنية على شاشة عرضية — لف الجهاز وكمّل</div>
+      </div>
+    </div>
+    <div id="viewport">
+      <div id="game-root"></div>
+      <div id="stage"><div id="hud-root"></div></div>
+      <!-- شاشة التحميل: ماركب ثابت عشان ترسم قبل ما الجافاسكربت يتحمّل.
+           المقاسات والألوان في styles.css، والقفل على أول فريم للعالم في
+           src/ui/loading-screen.ts. -->
+      <div id="loading-screen" role="status" aria-live="polite">
+        <div class="loading-inner">
+          <span class="loading-text">جار التحميل... <b class="loading-percent" data-loading-percent>0%</b></span>
+          <img class="loading-gear" data-loading-gear src="./assets/ui/loading/cog.png" alt="" />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
