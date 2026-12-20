@@ -4304,9 +4304,9 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
                الركن؛ الأصل فيه خمسة بس (التحالف · المباني · المتجر · التقنيات
                · قمر التجسس). اتنقلوا هنا بدل ما يتقفلوا — نفس شكل خانات
                العمود وتحت الملجأ بخطوة ٢٨px زي باقيهم. -->
-          <button class="lc-cell" data-lc-action="units" style="--y0:505;--y1:533"><img src="/assets/ui/left-col/lc1-infantry.png" alt=""><em>الوحدات</em></button>
+          <button class="lc-cell" data-lc-action="units" style="--y0:505;--y1:533"><img src="/assets/ui/left-col/lc-empty-plate.png" alt=""><em>الوحدات</em></button>
           <button class="lc-cell" data-lc-action="daily" style="--y0:533;--y1:561"><img src="./assets/ui/daily-login/giftbox.png" alt=""><em>يومي</em></button>
-          <button class="lc-cell" data-lc-action="alliance" style="--y0:561;--y1:589"><img src="/assets/ui/left-col/lc8-alliance.png" alt=""><em>التحالف</em></button>
+          <button class="lc-cell" data-lc-action="alliance" style="--y0:561;--y1:589"><img src="/assets/ui/left-col/lc-empty-plate.png" alt=""><em>التحالف</em></button>
         </div>
         <div class="tool-buttons">
           <button class="tool-btn tool-gold" data-action="build"><span>⚒</span><em>بناء</em></button>
