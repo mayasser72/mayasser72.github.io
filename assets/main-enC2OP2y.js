@@ -4358,10 +4358,10 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
                قمر التجسس · التقنيات · المتجر · المباني = من اليمين للشمال. العدد ٤ · محاذاة يمين · ~٨٠×٦٠. -->
           <!-- الأيقونة أصل حقيقي من الـSWF (راستر ٤× من client.swf، مش رسم ولا
                إيموجي)، واللافتة العربية نص فوق بلاطة ذهبية أصلية c3523. -->
-          <button class="corner-btn" data-action="attack" title="قمر التجسس"><img class="cb-ico" src="/assets/ui/icons/radar.png" alt=""><span class="cb-lbl">قمر التجسس</span></button>
-          <button class="corner-btn" data-action="tech" title="التقنيات"><img class="cb-ico" src="/assets/ui/icons/techtree.png" alt=""><span class="cb-lbl">التقنيات</span></button>
-          <button class="corner-btn" data-action="shop" title="المتجر"><img class="cb-ico" src="/assets/ui/icons/trade.png" alt=""><span class="cb-lbl">المتجر</span></button>
-          <button class="corner-btn" data-action="build" title="المباني"><img class="cb-ico" src="/assets/ui/icons/castle.png" alt=""><span class="cb-lbl">المباني</span></button>
+          <button class="corner-btn" data-action="attack" title="قمر التجسس"><img class="cb-ico" src="/assets/ui/hud-buttons/bar4-spy.png" alt=""><span class="cb-lbl">قمر التجسس</span></button>
+          <button class="corner-btn" data-action="tech" title="التقنيات"><img class="cb-ico" src="/assets/ui/hud-buttons/bar4-tech.png" alt=""><span class="cb-lbl">التقنيات</span></button>
+          <button class="corner-btn" data-action="shop" title="المتجر"><img class="cb-ico" src="/assets/ui/hud-buttons/bar4-shop.png" alt=""><span class="cb-lbl">المتجر</span></button>
+          <button class="corner-btn" data-action="build" title="المباني"><img class="cb-ico" src="/assets/ui/hud-buttons/bar4-buildings.png" alt=""><span class="cb-lbl">المباني</span></button>
         </div>
         <div class="result-overlay" hidden>
           <div class="result-card panel">
