@@ -4329,9 +4329,9 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
                البناء). الأصل مافيهوش الكلام ده خالص — عنصر مخترع. الأصل فيه
                **٣ لافتات مهام** فوق بعض في العمود اليمين. -->
           <div class="mission-col">
-            <button class="ms-row" data-ms="0"><span class="ms-banner"><img src="/assets/ui/missions/banner-new.png" alt=""><em class="ms-lbl">مهمة جديدة</em></span><span class="ms-thumb"><img src="/assets/units/Challenger.png" alt=""><i class="ms-gold"></i></span></button>
-            <button class="ms-row" data-ms="1"><span class="ms-banner"><img src="/assets/ui/missions/banner-done.png" alt=""><em class="ms-lbl done">تمت المهمة</em></span><span class="ms-thumb"><img src="/assets/units/HeavyGunner.png" alt=""><i class="ms-gold"></i></span></button>
-            <button class="ms-row" data-ms="2"><span class="ms-banner"><img src="/assets/ui/missions/banner-new.png" alt=""><em class="ms-lbl">مهمة جديدة</em></span><span class="ms-thumb"><img src="/assets/units/Challenger.png" alt=""><i class="ms-gold"></i></span></button>
+            <button class="ms-row" data-ms="0"><span class="ms-banner"><i class="ms-body"></i><em class="ms-lbl">مهمة جديدة</em></span><span class="ms-thumb"><img src="/assets/units/Challenger.png" alt=""><i class="ms-gold"></i></span></button>
+            <button class="ms-row" data-ms="1"><span class="ms-banner"><i class="ms-body"></i><em class="ms-lbl done">تمت المهمة</em></span><span class="ms-thumb"><img src="/assets/units/HeavyGunner.png" alt=""><b class="ms-check">✓</b></span></button>
+            <button class="ms-row" data-ms="2"><span class="ms-banner"><i class="ms-body"></i><em class="ms-lbl">مهمة جديدة</em></span><span class="ms-thumb"><img src="/assets/units/Cobra.png" alt=""><i class="ms-gold"></i></span></button>
           </div>
         </div>
         <div class="mission-bar">
