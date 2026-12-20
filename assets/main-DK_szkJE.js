@@ -4371,7 +4371,6 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
             <button class="rc-btn" data-restart>العب تاني</button>
           </div>
         </div>
-        <div class="info-line"><span class="info-text">اختار مبنى من الشريط وحطه على الأرض</span></div>
         <div class="unit-panel panel" hidden>
           <button class="up-close" type="button" data-close-panel aria-label="إغلاق">×</button>
           <div class="up-title"></div>
