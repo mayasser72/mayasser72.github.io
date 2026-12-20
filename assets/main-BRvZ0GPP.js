@@ -4294,18 +4294,19 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
              اكاديمية التدريب ⇒ academy · الملجأ ⇒ bunker.
              كل زرار بيفتح بوب-أب مبناها زي الدوس على المبنى نفسه على الخريطة. -->
         <div class="left-col">
-          <button class="lc-cell" data-lc="barracks" style="--y0:254;--y1:284"><img src="/assets/ui/left-col/lc1-infantry.png" alt=""><em>المعسكر</em></button>
-          <button class="lc-cell" data-lc="factory" style="--y0:300;--y1:326"><img src="/assets/ui/left-col/lc2-tank.png" alt=""><em>المصنع الحربي</em></button>
-          <button class="lc-cell" data-lc="airport" style="--y0:341;--y1:365"><img src="/assets/ui/left-col/lc3-air.png" alt=""><em>المطار الحربي</em></button>
+          <button class="lc-cell" data-lc="barracks" style="--y0:254;--y1:284"><img src="/assets/ui/left-col/lc1-infantry.png" alt=""><em>عسكري</em></button>
+          <button class="lc-cell" data-lc="factory" style="--y0:300;--y1:326"><img src="/assets/ui/left-col/lc2-tank.png" alt=""><em>المنشآت الحربية</em></button>
+          <button class="lc-cell" data-lc="airport" style="--y0:341;--y1:365"><img src="/assets/ui/left-col/lc3-air.png" alt=""><em>الطيار الحربي</em></button>
           <button class="lc-cell" data-lc="tech_center" style="--y0:390;--y1:420"><img src="/assets/ui/left-col/lc4-upgrade.png" alt=""><em>مركز التطوير</em></button>
-          <button class="lc-cell" data-lc="academy" style="--y0:432;--y1:460"><img src="/assets/ui/left-col/lc5-academy.png" alt=""><em>اكاديمية التدريب</em></button>
-          <button class="lc-cell" data-lc="bunker" style="--y0:476;--y1:505"><img src="/assets/ui/left-col/lc6-workshop.png" alt=""><em>الملجأ</em></button>
+          <button class="lc-cell" data-lc="academy" style="--y0:432;--y1:460"><img src="/assets/ui/left-col/lc5-academy.png" alt=""><em>أكاديمية التدريب</em></button>
+          <button class="lc-cell" data-lc="bunker" style="--y0:476;--y1:505"><img src="/assets/ui/left-col/lc6-workshop.png" alt=""><em>المصانع</em></button>
           <!-- **إضافة عندنا (٢٠ ديسمبر):** «الوحدات» و«يومي» كانوا في شريط
                الركن؛ الأصل فيه خمسة بس (التحالف · المباني · المتجر · التقنيات
                · قمر التجسس). اتنقلوا هنا بدل ما يتقفلوا — نفس شكل خانات
                العمود وتحت الملجأ بخطوة ٢٨px زي باقيهم. -->
           <button class="lc-cell" data-lc-action="units" style="--y0:505;--y1:533"><img src="/assets/ui/left-col/lc1-infantry.png" alt=""><em>الوحدات</em></button>
           <button class="lc-cell" data-lc-action="daily" style="--y0:533;--y1:561"><img src="./assets/ui/daily-login/giftbox.png" alt=""><em>يومي</em></button>
+          <button class="lc-cell" data-lc-action="alliance" style="--y0:561;--y1:589"><img src="/assets/ui/left-col/lc8-alliance.png" alt=""><em>التحالف</em></button>
         </div>
         <div class="tool-buttons">
           <button class="tool-btn tool-gold" data-action="build"><span>⚒</span><em>بناء</em></button>
@@ -4343,16 +4344,15 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
              التقنيات · قمر التجسس. الموسيقى والصوت فيهم مكانهم في بلوك
              الأيقونات فوق يمين، وحفظ/بريد مالهمش مقابل في الأصل فمش هنا. -->
         <div class="corner-buttons">
-          <button class="corner-btn" data-action="alliance" title="التحالف"><em>التحالف</em></button>
-          <button class="corner-btn" data-action="build" title="المباني"><em>المباني</em></button>
-          <button class="corner-btn" data-action="shop" title="المتجر"><em>المتجر</em></button>
-          <button class="corner-btn" data-action="tech" title="التقنيات"><em>التقنيات</em></button>
+          <!-- أربعة أزرار بأسماء الفريمات الأصلية (قرار صاحب المنتج ٢٠ ديسمبر،
+               مقروءة بتكبير ٣× على ١٢٨٠×٧٢٠ ومتأكدة من ثلاث فريمات:
+               attack/zw9vrULTQNI-160s · base-hud-pO1WKBHbIBk-22s ·
+               blocked28/defenses-033). ترتيب الـDOM معكوس لأن الشريط RTL:
+               قمر التجسس · التقنيات · المتجر · المباني = من اليمين للشمال. العدد ٤ · محاذاة يمين · ~٨٠×٦٠. -->
           <button class="corner-btn" data-action="attack" title="قمر التجسس"><em>قمر التجسس</em></button>
-          <!-- مدخل لوحة الدخول اليومي. **قرارنا مش من الأصل** (صاحب المنتج،
-               ١٩ ديسمبر): الفريمات بتورّي اللوحة مفتوحة بس مابتورّيش اللي
-               بيفتحها، وكانت بتفتح لوحدها مرة واحدة بس بعد أول تحميل. -->
-                    <!-- «يومي» انتقل للشريط الأيسر (٢٠ ديسمبر) — شريط الركن بقى خمسة
-               زي الأصل: التحالف · المباني · المتجر · التقنيات · قمر التجسس. -->
+          <button class="corner-btn" data-action="tech" title="التقنيات"><em>التقنيات</em></button>
+          <button class="corner-btn" data-action="shop" title="المتجر"><em>المتجر</em></button>
+          <button class="corner-btn" data-action="build" title="المباني"><em>المباني</em></button>
         </div>
         <div class="result-overlay" hidden>
           <div class="result-card panel">
