@@ -4267,8 +4267,8 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
                فوظيفتهم مجهولة — عناصر ساكنة (disabled) مش أزرار بتوعد بحاجة.
                الحلقة والقرص والجليف مرسومين (public/assets/ui/round/) على مقاس
                المستطيل المقيس ٦٣×٦٠. -->
-          <button class="edge-round edge-round-1" type="button" disabled title="غير متاح"><img src="/assets/ui/round/crane.svg" alt=""></button>
-          <button class="edge-round edge-round-2" type="button" disabled title="غير متاح"><img src="/assets/ui/round/hand.svg" alt=""></button>
+          <button class="edge-round edge-round-1" type="button" disabled title="غير متاح"><img src="/assets/ui/round/move.png" alt=""></button>
+          <button class="edge-round edge-round-2" type="button" disabled title="غير متاح"><img src="/assets/ui/round/hand.png" alt=""></button>
         <!-- طور الهجوم: نفس الشريط بمصدر بيانات تاني (العدو). كل مستطيل هنا
              مقاس من فريم pO1WKBHbIBk ثانية 47 (1280×720) ومكتوب بنسبه في
              styles.css؛ الصور نفسها مقصوصة من الفريم وأرقامه اتشالت بكسليًا
