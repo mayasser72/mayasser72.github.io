@@ -4241,6 +4241,7 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
           <b class="tb-val" data-cell="oil" data-val="oil" dir="ltr">0</b>
           <b class="tb-val" data-cell="power" data-val="power" dir="ltr">0</b>
           <b class="tb-val tb-val-medal" data-cell="medals" data-val="medals" dir="ltr">0</b>
+          <b class="tb-val tb-val-star" data-cell="stars" dir="ltr">0</b>
           <b class="tb-val" data-cell="ground" data-val="ground" dir="ltr">0</b>
           <b class="tb-val" data-cell="air" data-val="air" dir="ltr">0</b>
           <i class="tb-lvl-fill"></i>
@@ -4254,12 +4255,12 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
                مش قصاصات مكبّرة. اللون (برتقاني = شغّال، رمادي = مقفول) هو لون
                الفريم نفسه — مش فلتر علينا. -->
           <div class="tb-cluster">
-            <button class="tb-cbtn" data-cb="gear" title="إعدادات"><img src="/assets/ui/sys-icons/gear.svg" alt=""></button>
-            <button class="tb-cbtn" data-cb="music" title="موسيقى"><img src="/assets/ui/sys-icons/music.svg" alt=""></button>
-            <button class="tb-cbtn" data-cb="sound" title="صوت"><img src="/assets/ui/sys-icons/speaker.svg" alt=""></button>
-            <button class="tb-cbtn" data-cb="expand" title="تكبير"><img src="/assets/ui/sys-icons/expand.svg" alt=""></button>
-            <button class="tb-cbtn" data-cb="search" title="بحث"><img src="/assets/ui/sys-icons/zoom.svg" alt=""></button>
-            <button class="tb-cbtn tb-cbtn-off" data-cb="off" title="غير متاح" disabled><img src="/assets/ui/sys-icons/off.svg" alt=""></button>
+            <button class="tb-cbtn" data-cb="gear" title="إعدادات"><img src="/assets/ui/sys-icons/tb-gear.png" alt=""></button>
+            <button class="tb-cbtn" data-cb="music" title="موسيقى"><img src="/assets/ui/sys-icons/tb-music.png" alt=""></button>
+            <button class="tb-cbtn" data-cb="sound" title="صوت"><img src="/assets/ui/sys-icons/tb-sound.png" alt=""></button>
+            <button class="tb-cbtn" data-cb="expand" title="تكبير"><img src="/assets/ui/sys-icons/tb-expand.png" alt=""></button>
+            <button class="tb-cbtn" data-cb="search" title="بحث"><img src="/assets/ui/sys-icons/tb-search.png" alt=""></button>
+            <button class="tb-cbtn tb-cbtn-off" data-cb="off" title="غير متاح" disabled></button>
           </div>
           <!-- الزرارين المستديرين على الحرف اليمين [1185,498,1248,558] و
                [1185,562,1248,622]. مفيش فريم بيوري أي واحد منهم مضغوط،
