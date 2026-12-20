@@ -4230,6 +4230,7 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
              عند x 17.9% · y 12.5% · 20.8% × 2.8% من الفريم. -->
         <div class="tb-progress" data-progress><i data-progress-fill></i><span data-progress-text></span></div>
         <div class="top-bar">
+          <img class="tb-photo" src="/assets/ui/hud-top/default-photo-869-60x60.png" alt="">
           <div class="tb-name"><span class="tb-pname">محمد ياسر</span></div>
           <i class="tb-fill" data-fill="iron"></i>
           <i class="tb-fill" data-fill="oil"></i>
@@ -4242,6 +4243,8 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
           <b class="tb-val tb-val-medal" data-cell="medals" data-val="medals" dir="ltr">0</b>
           <b class="tb-val" data-cell="ground" data-val="ground" dir="ltr">0</b>
           <b class="tb-val" data-cell="air" data-val="air" dir="ltr">0</b>
+          <i class="tb-lvl-fill"></i>
+          <span class="tb-lvl-lbl">مستوى</span>
           <b class="tb-val tb-val-lvl" data-level-num dir="ltr">1</b>
         </div>
           <!-- شبكة ٢×٣ (٣ أعمدة × صفين) من docs/frames/base-hud-zA_cGaxirAU-12s.json
@@ -4905,12 +4908,20 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
       <button class="bpop-btn" data-act="upgrade">قم بتطوير</button>
       <button class="bpop-btn" data-act="rally" hidden>حدد نقطة التجميع</button>
       <button class="bpop-btn" data-act="move">حرك</button>
+      <!-- مداخل اللوحات التانية جوه لوحة المباني (قرار ٢٠ ديسمبر): الوحدات ·
+           يومي · التحالف. العمود الأيسر لازم يفضل ٦ خانات زي الأصل، والبلاطة
+           من الـSWF (misc/shape2844 ٨٩×٢٣) والنص العربي فوقها. -->
+      <div class="bpop-extra">
+        <button class="bpop-link" data-act="open-units">الوحدات</button>
+        <button class="bpop-link" data-act="open-daily">يومي</button>
+        <button class="bpop-link" data-act="open-alliance">التحالف</button>
+      </div>
     </div>
     <div class="bpop-side">
       <div class="bpop-row bpop-tier"><span>المستوى:</span><b class="bpop-tier-v"></b></div>
       <div class="bpop-row bpop-pow-row"><span>البناء:</span><b class="bpop-pow"></b></div>
     </div>
-  `,e.appendChild(n);let r=null;n.addEventListener(`click`,e=>{let n=e.target.closest(`[data-act]`);if(!n||!r)return;let i=n.dataset.act;i===`close`?t.onClose():(i===`enter`&&t.onEnter(r.id),i===`upgrade`&&t.onUpgrade(r.id),i===`rally`&&t.onRally(r.id),i===`move`&&t.onMove(r.id))});let i=(e,t)=>{if(r=e,!e)return n.hidden=!0,{needsCenter:!1};n.hidden=!1,n.querySelector(`.bpop-title`).textContent=e.nameAr;let i=n.querySelector(`[data-act="rally"]`);i&&(i.hidden=!e.trainsUnits);let o=n.querySelector(`[data-act="enter"]`);o&&(o.hidden=e.hasInterior===!1);let s=function(e){return Math.min(Math.max(e,0)+1,10)}(e.level??1),c=s,l=10-s,u=``;for(let e=0;e<c;e+=1)u+=`<svg class="star on" viewBox="0 0 10 10"><path d="${a3}"/></svg>`;for(let e=0;e<0;e+=1)u+=`<svg class="star open" viewBox="0 0 10 10"><path d="${a3}"/></svg>`;for(let e=0;e<l;e+=1)u+=`<svg class="star locked" viewBox="0 0 10 10"><path d="${a3}"/></svg>`;n.querySelector(`.bpop-stars`).innerHTML=u;let d=Math.max(1,e.level??1),f=e.power&&e.power.length>=d?e.power[d-1]:e.power?.[0]??null,p=n.querySelector(`.bpop-pow-row`),m=n.querySelector(`.bpop-pow`);p&&(p.hidden=f==null),m&&f!=null&&(m.textContent=`${f}/${f}`);let h=n.querySelector(`.bpop-tier`),g=n.querySelector(`.bpop-tier-v`),_=e.power&&e.power.length?e.power.length:d;return h&&(h.hidden=!1),g&&(g.textContent=`${d}/${_}`),a(t??null)},a=e=>{if(!e)return{needsCenter:!1};let t=n.offsetWidth,r=n.offsetHeight,i=e.cx-t/2,a=e.top-r+i3,o=Math.min(Math.max(i,2),Math.max(2,950-t-2)),s=Math.min(Math.max(a,2),Math.max(2,730-r-2));return n.style.left=`${Math.round(o)}px`,n.style.top=`${Math.round(s)}px`,n.style.right=`auto`,{needsCenter:!1}};return{show:i}}(ix,{onEnter:()=>{let e=o5;u5.show(null),l5.show(e),e&&(_8=e.id)},onUpgrade:e=>{u5.show(null),lx.upgradeBuilding(e)},onRally:e=>{u5.show(null),ox?.setRallyPick?.(e),lx.toast(`اضغط على الخلية اللي عايزها نقطة تجمع`)},onMove:e=>{u5.show(null),ox?.setMovePreview?.(e)},onClose:()=>{u5.show(null),_8=null,lx.closeBuildingDetail()}});{let e=ix,t=u3(),n=document.createElement(`div`);n.className=`eq-panel`,n.hidden=!0,n.innerHTML=`
+  `,e.appendChild(n);let r=null;n.addEventListener(`click`,e=>{let n=e.target.closest(`[data-act]`);if(!n||!r)return;let i=n.dataset.act;i===`close`?t.onClose():(i===`enter`&&t.onEnter(r.id),i===`upgrade`&&t.onUpgrade(r.id),i===`rally`&&t.onRally(r.id),i===`move`&&t.onMove(r.id),i===`open-units`&&(window.dispatchEvent(new CustomEvent(`diefco:open-units-apk`)),t.onClose()),i===`open-daily`&&(window.dispatchEvent(new CustomEvent(`diefco:open-daily`)),t.onClose()),i===`open-alliance`&&(window.dispatchEvent(new CustomEvent(`diefco:open-alliance`)),t.onClose()))});let i=(e,t)=>{if(r=e,!e)return n.hidden=!0,{needsCenter:!1};n.hidden=!1,n.querySelector(`.bpop-title`).textContent=e.nameAr;let i=n.querySelector(`[data-act="rally"]`);i&&(i.hidden=!e.trainsUnits);let o=n.querySelector(`[data-act="enter"]`);o&&(o.hidden=e.hasInterior===!1);let s=function(e){return Math.min(Math.max(e,0)+1,10)}(e.level??1),c=s,l=10-s,u=``;for(let e=0;e<c;e+=1)u+=`<svg class="star on" viewBox="0 0 10 10"><path d="${a3}"/></svg>`;for(let e=0;e<0;e+=1)u+=`<svg class="star open" viewBox="0 0 10 10"><path d="${a3}"/></svg>`;for(let e=0;e<l;e+=1)u+=`<svg class="star locked" viewBox="0 0 10 10"><path d="${a3}"/></svg>`;n.querySelector(`.bpop-stars`).innerHTML=u;let d=Math.max(1,e.level??1),f=e.power&&e.power.length>=d?e.power[d-1]:e.power?.[0]??null,p=n.querySelector(`.bpop-pow-row`),m=n.querySelector(`.bpop-pow`);p&&(p.hidden=f==null),m&&f!=null&&(m.textContent=`${f}/${f}`);let h=n.querySelector(`.bpop-tier`),g=n.querySelector(`.bpop-tier-v`),_=e.power&&e.power.length?e.power.length:d;return h&&(h.hidden=!1),g&&(g.textContent=`${d}/${_}`),a(t??null)},a=e=>{if(!e)return{needsCenter:!1};let t=n.offsetWidth,r=n.offsetHeight,i=e.cx-t/2,a=e.top-r+i3,o=Math.min(Math.max(i,2),Math.max(2,950-t-2)),s=Math.min(Math.max(a,2),Math.max(2,730-r-2));return n.style.left=`${Math.round(o)}px`,n.style.top=`${Math.round(s)}px`,n.style.right=`auto`,{needsCenter:!1}};return{show:i}}(ix,{onEnter:()=>{let e=o5;u5.show(null),l5.show(e),e&&(_8=e.id)},onUpgrade:e=>{u5.show(null),lx.upgradeBuilding(e)},onRally:e=>{u5.show(null),ox?.setRallyPick?.(e),lx.toast(`اضغط على الخلية اللي عايزها نقطة تجمع`)},onMove:e=>{u5.show(null),ox?.setMovePreview?.(e)},onClose:()=>{u5.show(null),_8=null,lx.closeBuildingDetail()}});{let e=ix,t=u3(),n=document.createElement(`div`);n.className=`eq-panel`,n.hidden=!0,n.innerHTML=`
     <div class="tp-window eq-window">
       <div class="tp-head">
         <div class="tp-tabs"><span class="tp-tab active">المعدات <b>${t.size}</b></span></div>
