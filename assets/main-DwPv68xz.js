@@ -4325,7 +4325,14 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
           <!-- عمود ١–٥ مقيس من فريم الأصل (full_base_1276x720_MlUP_170s · سجل U-017).
                الأصل مابيقولش الوظيفة، وربطناها بوضع البناء للكارت رقم n (قرار بتاعنا،
                مسجّل في DATA-NOTES) — فالـtitle بيقول للاعب هو بيدوس ليه. -->
-          ${[1,2,3,4,5].map(e=>`<button class="hotkey" data-hotkey="${e}" title="اختَر كارت البناء رقم ${e}" aria-label="كارت البناء رقم ${e}">${e}</button>`).join(``)}
+          <!-- **اتشال (٢٠ ديسمبر):** كان هنا ٥ مربعات مرقّمة ١–٥ (اختصارات كروت
+               البناء). الأصل مافيهوش الكلام ده خالص — عنصر مخترع. الأصل فيه
+               **٣ لافتات مهام** فوق بعض في العمود اليمين. -->
+          <div class="mission-col">
+            <button class="ms-row" data-ms="0"><span class="ms-banner"><img src="/assets/ui/missions/banner-new.png" alt=""><em class="ms-lbl">مهمة جديدة</em></span><span class="ms-thumb"><img src="/assets/ui/hud-top/shape2772__c2771_200x150.png" alt=""><i class="ms-gold"></i></span></button>
+            <button class="ms-row" data-ms="1"><span class="ms-banner"><img src="/assets/ui/missions/banner-done.png" alt=""><em class="ms-lbl done">تمت المهمة</em></span><span class="ms-thumb"><img src="/assets/ui/hud-top/shape2774__c2773_143x87.png" alt=""><i class="ms-gold"></i></span></button>
+            <button class="ms-row" data-ms="2"><span class="ms-banner"><img src="/assets/ui/missions/banner-new.png" alt=""><em class="ms-lbl">مهمة جديدة</em></span><span class="ms-thumb"><img src="/assets/ui/hud-top/shape2772__c2771_200x150.png" alt=""><i class="ms-gold"></i></span></button>
+          </div>
         </div>
         <div class="mission-bar">
           <div class="mb-title">المهام</div>
