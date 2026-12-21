@@ -4741,7 +4741,7 @@ texCoord = mod(texCoord, 1.0) * outFrame.zw + outFrame.xy;`},disable:!!e}}},8378
       </div>
       <div class="tp-list"></div>
     </div>`,ah(t),e.appendChild(t);let n=n_[0],r=e=>e.typeAr?e.typeAr:Eg.bySource[e.source]?.[e.type]??`نوع ${e.type}`,i=e=>{if(e.itemsZh)return`<bdi dir="ltr">${e.itemsZh}</bdi>`;if(!e.reward)return`بدون مكافأة`;if(/^[0-9|]+$/.test(e.reward))return`مكافأة #${e.reward}`;let t=/^activeValue=(\d+)$/.exec(e.reward);return t?`المكافأة: ${rh(t[1])}`:`المكافأة: ${e.reward}`},a=()=>{let e=e_.filter(e=>e.source===n),a=t.querySelector(`.tp-list`);a.innerHTML=e.map(e=>`<div class="tp-card">
-          <div class="tp-cname" title="${e.nameZh}">${e.name}</div>
+          <div class="tp-cname" title="${e.name}">${e.name}</div>
           <div class="tp-ctype">${r(e)}</div>
           <div class="tp-crew">${i(e)}</div>
           <div class="tp-cmeta">الهدف <bdi dir="ltr">${e.target}</bdi></div>
